@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>屈雅丽 · 个人主页</title>
+  <meta name="description" content="屈雅丽，数字媒体技术专业学生。这里有我的教育背景、作品与联系方式。">
+  <meta property="og:title" content="屈雅丽 · 个人主页">
+  <meta property="og:description" content="数字媒体技术专业学生。作品、教育背景与联系方式。">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">屈雅丽</a>
+      <nav class="site-nav">
+        <a href="#about">关于</a>
+        <a href="#education">教育背景</a>
+        <a href="#works">作品</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ① 个人信息 -->
+    <section class="hero" id="about">
+      <div class="wrap hero-inner">
+
+        <div class="hero-photo reveal" style="transition-delay:.05s">
+          <img src="images/me.png" alt="屈雅丽的头像">
+        </div>
+
+        <div class="hero-text">
+          <p class="eyebrow reveal" style="transition-delay:.12s">你好，我是</p>
+          <h1 class="reveal" style="transition-delay:.18s">屈雅丽</h1>
+          <p class="lead reveal" style="transition-delay:.24s">
+            数字媒体技术专业学生。
+          </p>
+          <p class="bio reveal" style="transition-delay:.30s">
+            杭州电子科技大学大三在读。喜欢游戏、电影、动漫等。
+          </p>
+
+          <ul class="chips reveal" style="transition-delay:.36s">
+            <li>HTML</li>
+            <li>unity</li>
+            <li>After Effects</li>
+            <li>C#</lAEi>
+            <li>游戏设计</li>
+            <li>Photoshop</li>
+            <li>Blender</li>
+            <li>图形学</li>
+          </ul>
+
+          <div class="hero-actions reveal" style="transition-delay:.42s">
+            <a class="btn btn--solid" href="#works">看看我的作品</a>
+            <a class="btn" href="mailto:you@example.com">给我发邮件</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ② 教育背景 -->
+    <section class="section" id="education">
+      <div class="wrap">
+        <p class="section-label reveal">教育背景</p>
+
+        <div class="timeline">
+
+          <article class="tl-item reveal" style="transition-delay:.06s">
+            <span class="tl-dot"></span>
+            <div class="tl-head">
+              <h3>杭州电子科技大学 · 数字媒体技术</h3>
+              <span class="tl-time">2024.09 – 2028.06</span>
+            </div>
+            <p class="tl-sub">本科</p>
+            <p>主修课程：计算机图形学、三维游戏开发、数字媒体后期制作、 C++面向对象程序设计、平面制作课程设计、三维建模技术、人工智能思维与运用、交互动画基础。</p>
+            <p>专业排名：前10%</p>
+            <p>大学英语6级证书，听说读写能力良好，能流利的用英语进行日常交流，浏览部分英文文档和书籍。
+              校学生科技协会视觉创意中心副主任，负责"挑战杯""新苗人才计划"等赛事的海报设计与对接，统筹视觉宣传物料的全流程制作，锻炼了我的审美和团队协作能力。
+            </p>
+          </article>
+
+    
+        </div>
+      </div>
+    </section>
+
+    <!-- ③ 作品（卡片由 main.js 自动生成） -->
+    <section class="section" id="works">
+      <div class="wrap">
+        <p class="section-label reveal">作品</p>
+        <div class="work-grid" id="workGrid"></div>
+      </div>
+    </section>
+
+    <!-- ④ 联系方式 -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <p class="section-label reveal">联系方式</p>
+
+        <p class="contact-lead reveal">
+          Hellohello.
+        </p>
+
+        <div class="contact-links reveal">
+          <a class="btn btn--solid" href="mailto:quuu07@qq.com">quuu07@qq.com</a>
+          <a class="btn" href="https://github.com/quuu07" target="_blank" rel="noopener">GitHub</a>
+         
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 屈雅丽</span>
+      <span>由 GitHub Pages 托管</span>
+    </div>
+  </footer>
+
+  <script src="works-data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
